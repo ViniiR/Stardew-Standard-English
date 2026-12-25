@@ -61,6 +61,13 @@
         },
         {
             "Action": "Include",
+            "FromFile": "assets/Data/Festivals.json",
+            "When": {
+                "Language": "en-std"
+            }
+        },
+        {
+            "Action": "Include",
             "FromFile": "assets/Strings/Characters.json",
             "When": {
                 "Language": "en-std"
