@@ -1,0 +1,12 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/Festivals/summer11",
+            "Entries": {
+                "Sebastian": "One year Sam put half a kilo of anchovies in the potluck soup. Ever wondered why Sam leads the town in community service hours?"
+            }
+        }
+
+    ]
+}
